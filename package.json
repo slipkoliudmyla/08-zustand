@@ -1,0 +1,32 @@
+{
+  "name": "08-zustand",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "check": "next typegen && tsc --noEmit",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.107.1",
+    "axios": "^1.21.1",
+    "modern-normalize": "^3.0.1",
+    "next": "^16.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-paginate": "^8.3.0",
+    "server-only": "^0.0.1",
+    "use-debounce": "^10.1.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.0",
+    "typescript": "~6.0.3"
+  }
+}
