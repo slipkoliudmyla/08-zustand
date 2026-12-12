@@ -9,7 +9,7 @@ import {
   keepPreviousData,
 } from '@tanstack/react-query';
 import { useDebouncedCallback } from 'use-debounce';
-import { deleteNote, fetchNotes } from '@/lib/api/notes';
+import { deleteNote, fetchNotes } from '@/lib/api';
 import { noteKey, notesKey } from '@/lib/queries';
 import type { NoteTag } from '@/types/note';
 import css from './NotesPage.module.css';

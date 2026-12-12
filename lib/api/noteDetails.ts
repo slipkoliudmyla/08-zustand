@@ -2,7 +2,7 @@ import 'server-only';
 import { cache } from 'react';
 import { QueryClient } from '@tanstack/react-query';
 import { notFound } from 'next/navigation';
-import { fetchNoteById } from '@/lib/api/notes';
+import { fetchNoteById } from '@/lib/api';
 import { noteKey } from '@/lib/queries';
 
 export const getNoteDetails = cache(async (id: string) => {
